@@ -1,0 +1,1 @@
+- 2026-12-11 (Yacine) : Configuration CMake du module bourses, structure PersistanceJson et donnees d'exemple JSON. 

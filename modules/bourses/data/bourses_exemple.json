@@ -1,0 +1,8 @@
+{
+  "programmes": [
+    { "id": "BRS-EXC-2026", "nom": "Bourse d'Excellence Academique UIN", "budget_total": 5000000.00, "budget_engage": 600000.00, "note_minimale": 14.50, "plafond_revenu": 150000.00 }
+  ],
+  "demandes": [
+    { "id": "DEM-001", "matricule_etudiant": "UIN-2026-0142", "id_programme": "BRS-EXC-2026", "moyenne": 16.20, "revenu_foyer": 95000.00, "statut": "Attribuee", "montant_attribue": 600000.00, "montant_verse": 300000.00 }
+  ]
+}

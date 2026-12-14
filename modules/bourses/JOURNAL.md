@@ -1,1 +1,2 @@
 - 2026-12-11 (Yacine) : Configuration CMake du module bourses, structure PersistanceJson et donnees d'exemple JSON. 
+- 2026-12-14 (Yacine) : Creation des modeles metier ProgrammeBourse et DemandeBourse avec validation et controle budgetaire. 

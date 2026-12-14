@@ -2,7 +2,11 @@ cmake_minimum_required(VERSION 3.25)
 project(UINCampusBourses VERSION 0.1.0 LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
-add_library(uincampus_bourses src/PersistanceJson.cpp)
+add_library(uincampus_bourses
+    src/PersistanceJson.cpp
+    src/ProgrammeBourse.cpp
+    src/DemandeBourse.cpp
+)
 target_include_directories(uincampus_bourses PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
 if(TARGET uincampus_options)
     target_link_libraries(uincampus_bourses PUBLIC uincampus_options)

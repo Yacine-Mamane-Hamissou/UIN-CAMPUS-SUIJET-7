@@ -6,6 +6,7 @@ add_library(uincampus_bourses
     src/PersistanceJson.cpp
     src/ProgrammeBourse.cpp
     src/DemandeBourse.cpp
+    src/GestionnaireBourses.cpp
 )
 target_include_directories(uincampus_bourses PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
 if(TARGET uincampus_options)

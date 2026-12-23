@@ -7,6 +7,7 @@ add_library(uincampus_bourses
     src/ProgrammeBourse.cpp
     src/DemandeBourse.cpp
     src/GestionnaireBourses.cpp
+    src/StatistiquesBourses.cpp
 )
 target_include_directories(uincampus_bourses PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
 if(TARGET uincampus_options)

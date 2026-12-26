@@ -12,12 +12,12 @@ bool PersistanceJson::sauvegarder(const DonneesBourses& donnees) const {
     fichier << std::fixed << std::setprecision(2) << "{\n  \"programmes\": [\n";
     for (std::size_t i = 0; i < donnees.programmes.size(); ++i) {
         const auto& p = donnees.programmes[i];
-        fichier << "    {\"id\": \"" ^<^< p.id ^<^< "\", \"nom\": \"" ^<^< p.nom ^<^< "\", \"budget_total\": " << p.budget_total << ", \"budget_engage\": " << p.budget_engage << ", \"note_minimale\": " << p.note_minimale << ", \"plafond_revenu\": " << p.plafond_revenu << "}" << (i + 1 < donnees.programmes.size() ? "," : "") << "\n";
+        fichier << "    {\"id\": \"" << p.id << "\", \"nom\": \"" << p.nom << "\", \"budget_total\": " << p.budget_total << ", \"budget_engage\": " << p.budget_engage << ", \"note_minimale\": " << p.note_minimale << ", \"plafond_revenu\": " << p.plafond_revenu << "}" << (i + 1 < donnees.programmes.size() ? "," : "") << "\n";
     }
     fichier << "  ],\n  \"demandes\": [\n";
     for (std::size_t i = 0; i < donnees.demandes.size(); ++i) {
         const auto& d = donnees.demandes[i];
-        fichier << "    {\"id\": \"" ^<^< d.id ^<^< "\", \"matricule_etudiant\": \"" ^<^< d.matricule_etudiant ^<^< "\", \"id_programme\": \"" ^<^< d.id_programme ^<^< "\", \"moyenne\": " << d.moyenne << ", \"revenu_foyer\": " << d.revenu_foyer << ", \"statut\": \"" ^<^< d.statut ^<^< "\", \"montant_attribue\": " << d.montant_attribue << ", \"montant_verse\": " << d.montant_verse << "}" << (i + 1 < donnees.demandes.size() ? "," : "") << "\n";
+        fichier << "    {\"id\": \"" << d.id << "\", \"matricule_etudiant\": \"" << d.matricule_etudiant << "\", \"id_programme\": \"" << d.id_programme << "\", \"moyenne\": " << d.moyenne << ", \"revenu_foyer\": " << d.revenu_foyer << ", \"statut\": \"" << d.statut << "\", \"montant_attribue\": " << d.montant_attribue << ", \"montant_verse\": " << d.montant_verse << "}" << (i + 1 < donnees.demandes.size() ? "," : "") << "\n";
     }
     fichier << "  ]\n}\n";
     return fichier.good();

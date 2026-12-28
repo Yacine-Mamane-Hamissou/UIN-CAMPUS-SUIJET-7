@@ -36,8 +36,10 @@ int main() {
     assert(persistance.sauvegarder(donnees) == true);
     assert(std::filesystem::exists(fichier_tmp));
     const auto charge = persistance.charger();
-    assert(charge.programmes.empty());
-    assert(charge.demandes.empty());
+    assert(charge.programmes.size() == 1);
+assert(charge.programmes[0].id == "P1");
+assert(charge.demandes.size() == 1);
+assert(charge.demandes[0].id == "D1");
     std::remove(fichier_tmp.c_str());
     std::cout << "Tous les tests bourses ont reussi !" << std::endl;
     return 0;

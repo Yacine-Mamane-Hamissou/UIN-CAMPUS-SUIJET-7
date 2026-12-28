@@ -1,5 +1,6 @@
 #pragma once
 #include "uincampus/bourses/GestionnaireBourses.hpp"
+#include <filesystem>
 #include <cstddef>
 #include <string>
 #include <vector>
@@ -24,5 +25,7 @@ public:
     [[nodiscard]] static BilanFinancier calculer(const GestionnaireBourses& gestionnaire);
     [[nodiscard]] static std::vector<std::string> lister_beneficiaires(const GestionnaireBourses& gestionnaire);
     [[nodiscard]] static std::string generer_rapport_texte(const GestionnaireBourses& gestionnaire);
+    [[nodiscard]] static bool exporter_csv_fr(const GestionnaireBourses& gestionnaire,
+                                             const std::filesystem::path& chemin_fichier);
 };
 }

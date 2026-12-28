@@ -31,3 +31,7 @@ target_link_libraries(uincampus_core PRIVATE uincampus_options)
 
 add_executable(uin-campus app/main.cpp)
 target_link_libraries(uin-campus PRIVATE uincampus_core uincampus_options)
+if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/modules/bourses/CMakeLists.txt")
+    add_subdirectory(modules/bourses)
+    target_link_libraries(uin-campus PRIVATE uincampus_bourses)
+endif()

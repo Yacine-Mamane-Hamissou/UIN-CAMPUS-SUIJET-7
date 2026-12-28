@@ -5,3 +5,5 @@ compile_commands.json
 .cache/
 .idea/
 *.exe
+.vscode/
+build_bourses/

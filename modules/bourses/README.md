@@ -16,8 +16,8 @@ cmake --build build_bourses
 ctest --test-dir build_bourses --output-on-failure
 ```
 ## Équipe
-- Yacine Mamane Hamissou — Conception, modèles métier, gestionnaire, persistance, livraison Git
-- Amoumoune — Persistance (`charger()`), statistiques financières, tests unitaires
+- Yacine Mamane Hamissou — Conception, modèles métier, gestionnaire, persistance, livraison Git, tests unitaires
+- Amoumoune — Persistance (`charger()`), statistiques financières.
 
 ## Utilisation
 ```cmd
@@ -32,4 +32,4 @@ Depuis le menu interactif, l'option `9` déclenche l'export CSV FR (`;` et BOM U
 ## État du projet
 - Socle fonctionnel (`BRS-01` à `BRS-05`) et exigences `EF-C02`, `EF-C05`, `EF-C06`, `EF-C10` en place et testés (`test_bourses.exe` OK).
 - Aucune modification du socle `UIN-Campus` (Annexe D : aucune).
-- Documentation complète : `docs/conception.md` et `docs/rapport.md` (incluant la déclaration d'usage d'IA).
+- Documentation complète : `docs/conception.md` et `docs/rapport.md`.
